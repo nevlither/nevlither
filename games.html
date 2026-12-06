@@ -2,21 +2,31 @@
 <html lang="en">
     <head>
         <title>games</title>
-        <link rel="icon" href="appearance/moon.png" type="image/png"></link>
         <link href="/appearance/font.css" rel="stylesheet">
         <style>
+            p {
+                user-select: none;
+            }
             body {
                 background-color: black;
             }
             .column {
                 float: left;
-                width: 15.33%;
-                padding: 1px;
+                width: 30.33%;
+                padding: 5px;
             }
             .row::after {
                 content: "";
                 clear: both;
                 display: table;
+            }
+            .box {
+display: flex;
+align-items: center;
+justify-content: center;
+width: 100%;
+height: 100%;
+border:2px solid white;
             }
             ::-webkit-scrollbar {
                     width: 20px;
@@ -37,16 +47,16 @@
     <center><p style="font-family: F000webfont; font-size: 70px; color: #FFF"> games </p></center>
     <div class="row">
         <!--stuff-->
-<class class="column"><figure>
+<div class="column"><figure>
     <a href="assets/games/orb ship.html">
-        <img src="assets/images/game images/orb ship title.png" width="290" height="200">
+        <img src="assets/images/game images/orb ship title.png" style="color:black;" target="_blank" width="290" height="200">
     </a>
-    </figure></class>
-<class class="column"><figure>
+    </figure></div>
+<div class="column"><figure>
     <a href="assets/games/Orange Egg.html">
-        <img src="assets/images/game images/orange egg title.png" width="290" height="200">
+        <img src="assets/images/game images/orange egg title.png" style="color:black;" target="_blank" width="290" height="200">
     </a>
-    </figure></class>
+    </figure></div>
         <!--this is for later-->
     </div>
     <div>
