@@ -17,6 +17,10 @@
   font-family: 'FFF Forward';
   src: url('/appearance/FFFFORWA.woff2') format('woff2');
     }
+  @font-face {
+    font-family: 'sidarabuna';
+    src: url('/appearance/sidarabuna.woff2') format('woff2');
+  }
 /* p {
   text-shadow: 2px 2px 2px #aaa;
 } */
